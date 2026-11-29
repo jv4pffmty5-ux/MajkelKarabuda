@@ -1,2 +1,3 @@
 python-telegram-bot[job-queue]==21.6
 httpx>=0.27
+metaapi-cloud-sdk
